@@ -22,7 +22,9 @@
   
 - 💻 Building across **SaaS, Decentralized Technologies, AI & Automation**.
     
-- 🏆 2× National Hackathon Champion | 🌍 Open-Source Project Admin ([Kepler](https://github.com/7-Blocks/Kepler))
+- 🏆 **2× Hackathon Champion** | GDG Premier League Udaipur & TechHack 2K25
+  
+- 🌍 **Open-Source Project Admin** at [Kepler](https://github.com/7-Blocks/Kepler) & [BluePrint](https://github.com/7-Blocks/blueprint)
     
 - 📫 Reach me at [**krish.khinchi@7block.in**](mailto:krish.khinchi@7block.in)
 
@@ -35,14 +37,14 @@
 <table>
   <tr>
     <td width="50%"><a href="https://kepler.7block.in/"><img width="1891" height="925" alt="image" src="https://github.com/user-attachments/assets/d2cd4771-75e6-42ad-9bc6-618ba65231e6" /></a><br><sup><strong>Live:</strong> kepler.7block.in</sup>
-    <td width="50%"><a href="https://aerotwin-ai.vercel.app/"><img width="1917" height="945" alt="image" src="https://github.com/user-attachments/assets/4d60b5fc-9159-4ad9-97ed-0e326170bea6" />
-</a><br><sup><strong>Live:</strong> aerotwin-ai.vercel.app</sup></td>
+    <td width="50%"><a href="https://blueprint.7block.in"><img width="1917" height="943" alt="image" src="https://github.com/user-attachments/assets/27a20f1d-e90e-4867-af3c-53ef90a1864c" />
+</a><br><sup><strong>Live:</strong> blueprint.7block.in</sup></td>
   </tr>
   <tr>
     <td width="50%"><a href="https://attentionnai.vercel.app/"><img width="1891" height="946" alt="image" src="https://github.com/user-attachments/assets/6a68609b-e307-4404-9f3d-c582c235e0ec" />
 </a><br><sup><strong>Live:</strong> attentionnai.vercel.app</sup>
-    <td width="50%"><a href="https://blueprint.7block.in"><img width="1917" height="943" alt="image" src="https://github.com/user-attachments/assets/353ded50-6339-4d41-81bc-dc16e7db9845" />
-</a><br><sup><strong>Live:</strong> blueprint.7block.in</sup></td>
+    <td width="50%"><a href="https://aerotwin-ai.vercel.app/"><img width="1917" height="945" alt="image" src="https://github.com/user-attachments/assets/4d60b5fc-9159-4ad9-97ed-0e326170bea6" />
+</a><br><sup><strong>Live:</strong> aerotwin-ai.vercel.app</sup></td>
   </tr>
 </table>
 
